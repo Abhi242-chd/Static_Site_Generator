@@ -2,7 +2,7 @@ from enum import Enum
 
 
 class TextType(Enum):
-    PLAIN = 'text (plain)'
+    TEXT = 'text (plain)'
 
     BOLD = '**Bold text**'
 
